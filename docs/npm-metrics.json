@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "refreshedAt": "2026-12-06T18:43:48.340Z",
+  "refreshedAt": "2026-12-07T23:49:40.853Z",
   "package": "@theihtisham/agent-shadow-brain",
   "repository": "ihtishaam-dev/agent-shadow-brain",
   "latest": "7.25.0",
   "created": "2026-04-10",
   "coverage": {
     "start": "2026-04-10",
-    "end": "2026-12-05",
+    "end": "2026-12-06",
     "completeSinceCreation": true
   },
   "npm": {
-    "total": 7405,
+    "total": 7417,
     "lastDay": {
-      "downloads": 74,
-      "start": "2026-12-05",
-      "end": "2026-12-05",
+      "downloads": 9,
+      "start": "2026-12-06",
+      "end": "2026-12-06",
       "package": "@theihtisham/agent-shadow-brain"
     },
     "lastWeek": {
-      "downloads": 176,
-      "start": "2026-11-29",
-      "end": "2026-12-05",
+      "downloads": 171,
+      "start": "2026-11-30",
+      "end": "2026-12-06",
       "package": "@theihtisham/agent-shadow-brain"
     },
     "lastMonth": {
-      "downloads": 2033,
-      "start": "2026-11-06",
-      "end": "2026-12-05",
+      "downloads": 2041,
+      "start": "2026-11-07",
+      "end": "2026-12-06",
       "package": "@theihtisham/agent-shadow-brain"
     },
     "periods": [
       {
-        "downloads": 7405,
+        "downloads": 7417,
         "start": "2026-04-10",
-        "end": "2026-12-05",
+        "end": "2026-12-06",
         "package": "@theihtisham/agent-shadow-brain"
       }
     ]
