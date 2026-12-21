@@ -1,13 +1,13 @@
 # Package and repository statistics
 
-Last successful refresh: **2026-12-19T15:28:32.733Z**. Counts are snapshots from public npm and GitHub APIs.
+Last successful refresh: **2026-12-21T19:49:14.770Z**. Counts are snapshots from public npm and GitHub APIs.
 
 | Metric | Count | Coverage |
 | --- | ---: | --- |
-| npm total downloads | **7,861** | 2026-04-10 through 2026-12-18, inclusive |
-| npm latest day | 32 | 2026-12-18 through 2026-12-18 |
-| npm last 7 days | 349 | 2026-12-12 through 2026-12-18 |
-| npm last 30 days | 938 | 2026-11-19 through 2026-12-18 |
+| npm total downloads | **7,897** | 2026-04-10 through 2026-12-20, inclusive |
+| npm latest day | 25 | 2026-12-20 through 2026-12-20 |
+| npm last 7 days | 322 | 2026-12-14 through 2026-12-20 |
+| npm last 30 days | 951 | 2026-11-21 through 2026-12-20 |
 | GitHub stars | 1 | At refresh |
 | GitHub forks | 0 | At refresh |
 | GitHub watchers | 0 | At refresh |
